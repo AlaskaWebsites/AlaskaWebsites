@@ -61,19 +61,6 @@ Na fronteira de **LLM Security**, desenho defesa em profundidade contra prompt i
 
 ---
 
-### 📊 Estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlaskaWebsites&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaskaWebsites&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=AlaskaWebsites&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Streak Stats"/>
-</div>
-
----
-
 ### 🐍 O snake comendo meus commits
 
 <picture>
