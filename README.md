@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="assets/matrix-rain.gif" alt="matrix rain" width="100%"/>
+
 # Danilo Gozzi
 
 ### Engenheiro Full Stack Sênior & IA Aplicada
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=136ED4&center=true&vCenter=true&width=600&lines=RAG+H%C3%ADbrido+%C2%B7+Agentes+(LangGraph)+%C2%B7+LLM+Security;Python+para+Engenharia+de+IA;TypeScript%2FNestJS+em+produ%C3%A7%C3%A3o;Red+teaming+automatizado+%C2%B7+OWASP+LLM+Top+10)](https://github.com/AlaskaWebsites)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=RAG+H%C3%ADbrido+%C2%B7+Agentes+(LangGraph)+%C2%B7+LLM+Security;Python+para+Engenharia+de+IA;TypeScript%2FNestJS+em+produ%C3%A7%C3%A3o;Red+teaming+automatizado+%C2%B7+OWASP+LLM+Top+10)](https://github.com/AlaskaWebsites)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danilogozzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilogozzi)
 [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-136ed4?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/AlaskaWebsites/cv)
